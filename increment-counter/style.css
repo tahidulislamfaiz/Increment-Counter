@@ -1,0 +1,43 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+html,body{
+    height: 100%;
+    width: 100%;
+}
+body{
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    overflow: hidden;
+    background-color: lightseagreen;
+    color: #fff;
+    font-family: 'Courier New', Courier, monospace;
+    font-size: 20px;
+    font-weight: 800;
+}
+.counter-container{
+ display: flex;
+ justify-content: center;
+ align-items: center;
+ flex-direction: column;
+ margin: 30px 60px;
+cursor: pointer;
+}
+.counter{
+    margin-top: 30px;
+    font-size: 60px;
+    
+}
+.counter-container i{
+    color: rgb(155, 83, 83);
+    font-size: 40px;
+}
+
+
+.counter-container span{
+    color: black;
+}
